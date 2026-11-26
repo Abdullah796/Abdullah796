@@ -11,6 +11,7 @@ Workzish started at the gym where I trained. In 2020 the owner of Body Shape in 
 - A branded member app
 
 **Who builds it**
+
 I'm the founder and CTO, and I still design the system myself. I've been building software professionally since 2020, at [Devzish](https://devzish.com/?utm_source=github&utm_medium=profile&utm_campaign=readme) (my software company, which also builds bespoke software for clients) and for teams in the UAE and Bahrain.
 
 **Run a facility?** [Book a demo](https://workzish.com/?utm_source=github&utm_medium=profile&utm_campaign=readme-demo) · [LinkedIn](https://www.linkedin.com/in/syed-abdullah-5257081a5/)
