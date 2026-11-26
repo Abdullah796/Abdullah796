@@ -1,9 +1,16 @@
-Senior Backend Engineer with experience designing and building end-to-end backend systems for real-world products.
+# Syed Abdullah
 
-My core expertise is in Java and Spring Boot, where I focus on scalable APIs, clean architecture, database design, and business-critical domains such as payments, accounting, memberships, and workflow-driven systems.
+Founder & CTO of **[Workzish](https://workzish.com/?utm_source=github&utm_medium=profile&utm_campaign=readme)**, software that runs sports facilities in Pakistan: gyms, padel courts, swimming pools, snooker clubs and performance studios.
 
-Alongside backend development, I’ve also worked with Angular, React, Flutter, and Node.js, which allows me to collaborate effectively across the stack and build product-oriented solutions with a strong understanding of frontend and integration concerns.
+Workzish started at the gym where I trained. In 2020 the owner of Body Shape in Karachi asked me to build a point-of-sale system for the gym; in 2021 that grew into Workzish, and Body Shape is still with us today.
 
-I’ve owned features from requirements and system design through implementation, optimization, and production support, and I’m comfortable working in remote, asynchronous teams.
+**What Workzish runs in one system**
+- Memberships, renewals and dues, with WhatsApp, SMS and email reminders
+- Biometric door access tied to membership status
+- Class and court booking, POS, payroll and reports
+- A branded member app
 
-Email: **abdullahabrar796@gmail.com**
+**Who builds it**
+I'm the founder and CTO, and I still design the system myself. I've been building software professionally since 2020, at [Devzish](https://devzish.com/?utm_source=github&utm_medium=profile&utm_campaign=readme) (my software company, which also builds bespoke software for clients) and for teams in the UAE and Bahrain.
+
+**Run a facility?** [Book a demo](https://workzish.com/?utm_source=github&utm_medium=profile&utm_campaign=readme-demo) · [LinkedIn](https://www.linkedin.com/in/syed-abdullah-5257081a5/)
